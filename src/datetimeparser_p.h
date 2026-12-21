@@ -5,6 +5,8 @@
     SPDX-License-Identifier: LGPL-2.1-or-later
 */
 
+#pragma once
+
 #include "kfilemetadata_debug.h"
 
 #include <QDateTime>
