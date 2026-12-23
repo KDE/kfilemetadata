@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kfilemetadata package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kfilemetadata\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2025-04-02 19:38+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -58,13 +59,13 @@ msgstr "Transponēts"
 #, kde-format
 msgctxt "Description of image orientation, counter clock-wise rotated"
 msgid "90° rotated CCW "
-msgstr "par 90° pagriezts pa kreisi "
+msgstr "Par 90° pagriezts pa kreisi "
 
 #: src/formatstrings.cpp:84
 #, kde-format
 msgctxt "Description of image orientation"
 msgid "Transversed"
-msgstr "Sašķiebts"
+msgstr "Transversēts"
 
 #: src/formatstrings.cpp:85
 #, kde-format
@@ -88,13 +89,13 @@ msgstr "Uzzibsnīja"
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Fired, return light not detected"
-msgstr "Uzzibsnīja, atstarojoša gaisma nav konstatēta"
+msgstr "Uzzibsnīja, atstarotā gaisma nav konstatēta"
 
 #: src/formatstrings.cpp:99
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Fired, return light detected"
-msgstr "Uzzibsnīja, atstarojoša gaisma ir konstatēta"
+msgstr "Uzzibsnīja, atstarotā gaisma ir konstatēta"
 
 #: src/formatstrings.cpp:100
 #, kde-format
@@ -112,13 +113,13 @@ msgstr "Jā, obligāta"
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Yes, compulsory, return light not detected"
-msgstr "Jā, obligāta, atstarojošā gaisma nav konstatēta"
+msgstr "Jā, obligāta, atstarotā gaisma nav konstatēta"
 
 #: src/formatstrings.cpp:103
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Yes, compulsory, return light detected"
-msgstr "Jā, obligāta, atstarojošā gaisma ir konstatēta"
+msgstr "Jā, obligāta, atstarotā gaisma ir konstatēta"
 
 #: src/formatstrings.cpp:104
 #, kde-format
@@ -130,7 +131,7 @@ msgstr "Nē, piespiedu izslēgta"
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "No, did not fire, return light not detected"
-msgstr "Nē, neuzzibsnīja, atstarojošā gaisma nav konstatēta"
+msgstr "Nē, neuzzibsnīja, atstarotā gaisma nav konstatēta"
 
 #: src/formatstrings.cpp:106
 #, kde-format
@@ -148,13 +149,13 @@ msgstr "Jā, automātiska"
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Yes, auto, return light not detected"
-msgstr "Jā, automātiska, atstarojošā gaisma nav konstatēta"
+msgstr "Jā, automātiska, atstarotā gaisma nav konstatēta"
 
 #: src/formatstrings.cpp:109
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Yes, auto, return light detected"
-msgstr "Jā, automātiska, atstarojošā gaisma ir konstatēta"
+msgstr "Jā, automātiska, atstarotā gaisma ir konstatēta"
 
 #: src/formatstrings.cpp:110
 #, kde-format
@@ -178,13 +179,13 @@ msgstr "Jā, sarkano acu novēršana"
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Yes, red-eye reduction, return light not detected"
-msgstr "Jā, sarkano acu novēršana, atstarojošā gaisma nav konstatēta"
+msgstr "Jā, sarkano acu novēršana, atstarotā gaisma nav konstatēta"
 
 #: src/formatstrings.cpp:114
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Yes, red-eye reduction, return light detected"
-msgstr "Jā, sarkano acu novēršana, atstarojošā gaisma ir konstatēta"
+msgstr "Jā, sarkano acu novēršana, atstarotā gaisma ir konstatēta"
 
 #: src/formatstrings.cpp:115
 #, kde-format
@@ -196,13 +197,13 @@ msgstr "Jā, obligāta, sarkano acu novēršana"
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Yes, compulsory, red-eye reduction, return light not detected"
-msgstr "Jā, obligāta, sarkano acu novēršana, atstarojošā gaisma nav konstatēta"
+msgstr "Jā, obligāta, sarkano acu novēršana, atstarotā gaisma nav konstatēta"
 
 #: src/formatstrings.cpp:117
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Yes, compulsory, red-eye reduction, return light detected"
-msgstr "Jā, obligāta, sarkano acu novēršana, atstarojošā gaisma ir konstatēta"
+msgstr "Jā, obligāta, sarkano acu novēršana, atstarotā gaisma ir konstatēta"
 
 #: src/formatstrings.cpp:118
 #, kde-format
@@ -220,21 +221,20 @@ msgstr "Nē, automātiska, sarkano acu novēršana"
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Yes, auto, red-eye reduction"
-msgstr "Nē, automātiska, sarkano acu novēršana"
+msgstr "Jā, automātiska, sarkano acu novēršana"
 
 #: src/formatstrings.cpp:121
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Yes, auto, red-eye reduction, return light not detected"
 msgstr ""
-"Jā, automātiska, sarkano acu novēršana, atstarojošā gaisma nav konstatēta"
+"Jā, automātiska, sarkano acu novēršana, atstarotā gaisma nav konstatēta"
 
 #: src/formatstrings.cpp:122
 #, kde-format
 msgctxt "Description of photo flash"
 msgid "Yes, auto, red-eye reduction, return light detected"
-msgstr ""
-"Jā, automātiska, sarkano acu novēršana, atstarojošā gaisma ir konstatēta"
+msgstr "Jā, automātiska, sarkano acu novēršana, atstarotā gaisma ir konstatēta"
 
 #: src/formatstrings.cpp:127
 #, kde-format
@@ -308,12 +308,9 @@ msgid "Empty"
 msgstr "Tukšs"
 
 #: src/propertyinfo.cpp:46
-#, fuzzy
-#| msgctxt "@label"
-#| msgid "Description"
 msgctxt "@label accessible alt text"
 msgid "Assistive Description"
-msgstr "Apraksts"
+msgstr "Apraksts palīgtehnoloģijām"
 
 #: src/propertyinfo.cpp:47
 msgctxt "@label music album"
@@ -333,7 +330,7 @@ msgstr "Izpildītājs"
 #: src/propertyinfo.cpp:50
 msgctxt "@label"
 msgid "Aspect Ratio"
-msgstr "Proporcijas"
+msgstr "Malu attiecība"
 
 #: src/propertyinfo.cpp:51
 msgctxt "@label"
@@ -433,7 +430,7 @@ msgstr "Valoda"
 #: src/propertyinfo.cpp:70
 msgctxt "@label number of lines"
 msgid "Line Count"
-msgstr "Līniju skaits"
+msgstr "Rindu skaits"
 
 #: src/propertyinfo.cpp:71
 msgctxt "@label"
@@ -448,7 +445,7 @@ msgstr "Lapu skaits"
 #: src/propertyinfo.cpp:73
 msgctxt "@label EXIF"
 msgid "Aperture Value"
-msgstr "Fokusa proporcijas"
+msgstr "Diafragmas vērtība"
 
 #: src/propertyinfo.cpp:74
 msgctxt "@label EXIF"
@@ -483,7 +480,7 @@ msgstr "Fokusa attālums"
 #: src/propertyinfo.cpp:80
 msgctxt "@label EXIF"
 msgid "Focal Length 35mm"
-msgstr "Fokusa attālums 35mm"
+msgstr "Fokusa attālums 35 mm"
 
 #: src/propertyinfo.cpp:81
 msgctxt "@label EXIF"
@@ -688,7 +685,7 @@ msgstr "Tulkojumi"
 #: src/propertyinfo.cpp:121
 msgctxt "@label number of fuzzy translated strings"
 msgid "Draft Translations"
-msgstr "Tulkojumu melnraksts"
+msgstr "Tulkojumu melnraksti"
 
 #: src/propertyinfo.cpp:122
 msgctxt "@label translation author"
