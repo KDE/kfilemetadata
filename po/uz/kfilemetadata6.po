@@ -571,7 +571,7 @@ msgstr "Namuna oliş tezligi"
 #: src/propertyinfo.cpp:99
 msgctxt "@label"
 msgid "Subject"
-msgstr "Subyekt"
+msgstr "Mavzu"
 
 #: src/propertyinfo.cpp:100
 msgctxt "@label"
@@ -606,7 +606,7 @@ msgstr "Ansambl"
 #: src/propertyinfo.cpp:106
 msgctxt "@label"
 msgid "Arranger"
-msgstr "Aranjerovkaçisi"
+msgstr "Aranjirovkaçi"
 
 #: src/propertyinfo.cpp:107
 msgctxt "@label"
@@ -716,7 +716,7 @@ msgstr "E-poçta biriktirmasi yuboruvçisi"
 #: src/propertyinfo.cpp:128
 msgctxt "@label the message ID of an email this file was attached to"
 msgid "E-Mail Attachment Message ID"
-msgstr "E-poçta biriktirmasi xabar ID si"
+msgstr "E-poçta biriktirmasi xabar IDsi"
 
 #: src/typeinfo.cpp:37
 msgctxt "@label"
