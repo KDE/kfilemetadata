@@ -13,3 +13,4 @@ Options:
  test-before-installing: True
  require-passing-tests-on: ['Linux', 'FreeBSD', 'Windows']
  run-installed-library-check-on: ['@all']
+ enable-ubsan: True
